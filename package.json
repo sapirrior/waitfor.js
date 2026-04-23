@@ -1,6 +1,6 @@
 {
   "name": "waitfor.js",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Utility for controlling how long async operations are awaited.",
   "type": "module",
   "main": "src/index.js",
