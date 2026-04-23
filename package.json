@@ -1,0 +1,27 @@
+{
+  "name": "waitfor.js",
+  "version": "1.0.0",
+  "description": "Utility for controlling how long async operations are awaited.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./errors": "./src/errors.js"
+  },
+  "files": [
+    "src/",
+    "README.md"
+  ],
+  "keywords": [
+    "timeout",
+    "async",
+    "promise",
+    "abort",
+    "utility"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}
